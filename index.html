@@ -11,8 +11,13 @@
   <title>Hshmat Sahak</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hshmat Sahak, MASc student at the University of Toronto working on robot learning, world models, and planning under uncertainty.">
+  <meta property="og:title" content="Hshmat Sahak">
+  <meta property="og:description" content="MASc student at the University of Toronto working on robot learning, world models, and planning under uncertainty.">
+  <meta property="og:image" content="https://hshmatsahak.github.io/imgs/oscar.png">
+  <meta property="og:type" content="website">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
   <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
@@ -36,11 +41,14 @@
       <div class="navbar-collapse collapse" id="bs-example-navbar-collapse-1">
         <ul class="nav navbar-nav navbar-right">
             <li class="nav-item"><a href="#about">About</a></li>
+            <li class="nav-item"><a href="#news">News</a></li>
+            <li class="nav-item"><a href="#publications">Publications</a></li>
+            <li class="nav-item"><a href="#gallery">Gallery</a></li>
             <li class="nav-item"><a href="#education">Education</a></li>
             <li class="nav-item"><a href="#experience">Experience</a></li>
-            <li class="nav-item"><a href="#publications">Publications</a></li> 
             <li class="nav-item"><a href="#projects">Projects</a></li>
-            <li class="nav-item"><a href="Curriculum_Vitae.pdf" download="Hshmat_Sahak_CV">CV</a></li> 
+            <li class="nav-item"><a href="#awards">Awards</a></li>
+            <li class="nav-item"><a href="Curriculum_Vitae.pdf" target="_blank" rel="noopener noreferrer">CV</a></li>
         </ul>
       </div>
     </div>
@@ -52,50 +60,241 @@
     <div>
         <div class="panel">
             <!--About-->
-            <h1 id="about">Hshmat Sahak</h1>     
-            <img class="img-responsive headshot" src="imgs/me.png" alt=""><br>       
-            <p>I am a final-year MASc student at the University of Toronto (UofT), co-advised by <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Tim Barfoot</a> and <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/" target="_blank" rel="noopener noreferrer">Nick Rhinehart</a>. My MASc thesis revolves around perception and planning in indoor environments. I completed my BASc in Engineering Science at UofT, with a major in Machine Intelligence and a minor in Robotics & Mechatronics. My <a href="thesis.pdf" target="_blank" rel="noopener noreferrer">BASc thesis</a> was people detection in cluttered indoor environments.
+            <h1 id="about">Hshmat Sahak</h1>
+            <p class="links">
+                <a href="mailto:hshmat.sahak@mail.utoronto.ca">Email</a> /
+                <a href="Curriculum_Vitae.pdf" target="_blank" rel="noopener noreferrer">CV</a> /
+                <a href="https://scholar.google.com/citations?user=-L6_9fwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> /
+                <a href="https://github.com/hshmatsahak" target="_blank" rel="noopener noreferrer">GitHub</a> /
+                <a href="https://www.linkedin.com/in/hshmat-sahak-08314b1b5" target="_blank" rel="noopener noreferrer">LinkedIn</a> /
+                <a href="https://twitter.com/HshmatSahak" target="_blank" rel="noopener noreferrer">Twitter</a>
             </p>
-            
-            <p>I am fortunate to have worked at great companies and research labs. I have previously worked at the <a href="https://vectorinstitute.ai/" target="_blank" rel="noopener noreferrer">Vector Institute</a> for AI 
-                (advised by <a href="https://jimmylba.github.io/" target="_blank" rel="noopener noreferrer">Prof. Jimmy Ba</a>), <a href="https://research.google/teams/brain" target="_blank" rel="noopener noreferrer">Google Brain</a> (Student Researcher, advised by <a href="https://www.cs.toronto.edu/~fleet/" target="_blank" rel="noopener noreferrer">Prof. David Fleet</a>), 
-                <a href="https://www.tesla.com/" target="_blank" rel="noopener noreferrer">Tesla</a> (Software Automation Engineer Intern) and <a href="https://www.nvidia.com/en-us/" target="_blank" rel="noopener noreferrer">Nvidia</a> 
-                (Deep Learning Intern). At UofT, I have completed research internships at the <a href="https://d3m.mie.utoronto.ca/" target="_blank" rel="noopener noreferrer">Data-Driven Decision-Making Lab</a> 
-                (advised by <a href="https://www.mie.utoronto.ca/faculty_staff/sanner/" target="_blank" rel="noopener noreferrer">Prof. Scott Sanner</a>) and the <a href="https://www.dynsyslab.org/vision-news/" target="_blank" rel="noopener noreferrer">Dynamic Systems Lab</a> 
-                (advised by <a href="https://www.dynsyslab.org/prof-angela-schoellig/" target="_blank" rel="noopener noreferrer">Prof. Angela Schoellig</a>).
+            <img class="img-responsive headshot" src="imgs/headshot.jpg" alt="Photo of Hshmat Sahak">
+            <p>I am a final-year MASc student at the University of Toronto (UofT), co-advised by <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Tim Barfoot</a> and <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/" target="_blank" rel="noopener noreferrer">Nick Rhinehart</a>, and supported by an NSERC CGS-M and the Vector Scholarship in AI.
+                My <a href="masc_thesis.pdf" target="_blank" rel="noopener noreferrer">MASc thesis</a> is on robot navigation around temporary obstacles: learning when to wait, observe, or reroute.
+                I completed my BASc in Engineering Science at UofT, with a major in Machine Learning and a minor in Robotics & Mechatronics. My <a href="thesis.pdf" target="_blank" rel="noopener noreferrer">BASc thesis</a>, with Tim Barfoot, was on LiDAR-based people detection in cluttered indoor environments.
             </p>
-            
-            <p>My plan is to pursue a PhD within computer vision for better robot perception and/or planning algorithms for mobile robots.
+
+            <p>Before my MASc, I worked on generative and multimodal models. At <a href="https://research.google/teams/brain" target="_blank" rel="noopener noreferrer">Google Brain</a> (Student Researcher, advised by <a href="https://www.cs.toronto.edu/~fleet/" target="_blank" rel="noopener noreferrer">Prof. David Fleet</a>), I led SR3+, a diffusion model for super-resolution of real-world images.
+                At the <a href="https://vectorinstitute.ai/" target="_blank" rel="noopener noreferrer">Vector Institute</a> (advised by <a href="https://jimmylba.github.io/" target="_blank" rel="noopener noreferrer">Prof. Jimmy Ba</a>), I trained image classifiers on diffusion-generated data, and at <a href="https://www.cerebras.net/" target="_blank" rel="noopener noreferrer">Cerebras</a> (Applied ML Intern), I built datasets for multimodal visual reasoning.
+                I have also interned at <a href="https://www.tesla.com/" target="_blank" rel="noopener noreferrer">Tesla</a> and <a href="https://www.nvidia.com/en-us/" target="_blank" rel="noopener noreferrer">Nvidia</a>, and completed research internships at UofT's <a href="https://d3m.mie.utoronto.ca/" target="_blank" rel="noopener noreferrer">Data-Driven Decision-Making Lab</a>
+                (advised by <a href="https://www.mie.utoronto.ca/faculty_staff/sanner/" target="_blank" rel="noopener noreferrer">Prof. Scott Sanner</a>) and Dynamic Systems Lab
+                (advised by <a href="https://www.ce.cit.tum.de/lsy/prof-angela-schoellig/" target="_blank" rel="noopener noreferrer">Prof. Angela Schoellig</a>), where I generated real-time trajectories to synchronize 50 drones with live music.
             </p>
-            
-            <p>My specific research interests include:
+
+            <p><b>I am applying to PhD programs for Fall 2027.</b>
+            </p>
+
+            <p>My research interests include:
                 <ul>
-                    <li>Robot Perception - 3D Object Detection and Semantic Segmentation for Scene Understanding</li>
-                    <li>Autonomous Path Planning for Indoor and Outdoor Navigation of Robots</li>
-                    <li>Developing efficient learning algorithms for function optimization in Deep Neural Networks</li>
-                    <li>Generative AI for Image-to-Image and Discriminative tasks- e.g., Diffusion Models, GANs, NeRF Models</li>
-                    <li>Broadly interested in Reinforcement Learning and NLP</li>
-                    <li>Broadly interested in Computer Networks and Distributed Systems</li>
+                    <li>World models for planning and decision-making</li>
+                    <li>Planning under uncertainty: knowing when to trust a learned model</li>
+                    <li>Grounding vision-language(-action) models and LLM/VLM agents in robot experience</li>
+                    <li>Reinforcement learning in learned simulators</li>
                 </ul>
             </p>
 
             <p>
-                If you are a current Graduate student in Machine Learning, Robotics, or at the intersection, I would love to hear about your work!
-                If you are an incoming Engineering Science student, feel free to connect to ask questions about the program. You can reach me at 
-                <a href="mailto:hshmat.sahak@mail.utoronto.ca" target="_blank" rel="noopener noreferrer">hshmat.sahak@mail.utoronto.ca</a>
+                I am always happy to chat about research or potential collaborations. Feel free to reach out at
+                <a href="mailto:hshmat.sahak@mail.utoronto.ca" target="_blank" rel="noopener noreferrer">hshmat.sahak@mail.utoronto.ca</a>.
             </p>
 
-            <!-- <p><b>hshmat.sahak@mail.utoronto.ca</b><br>
-            <p>University of Toronto<br>
-            Undergraduate, 4th year<br>
-            Major: Machine Learning<br>
-            Minor: Robotics and Mechatronics <br>
-            </p> -->
         </div>
-        
-        <!-- Links on the Sidebar -->
-        <div class="panel" style="text-align: center;">
-            <a href="https://scholar.google.com/citations?user=-L6_9fwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a> / <a href="https://twitter.com/HshmatSahak" target="_blank" rel="noopener noreferrer">Twitter</a> / <a href="https://www.linkedin.com/in/hshmat-sahak-08314b1b5" target="_blank" rel="noopener noreferrer">LinkedIn</a> / <a href="https://github.com/hshmatsahak" target="_blank" rel="noopener noreferrer">Github</a>
+
+        <!--News-->
+        <div class="panel">
+            <h2 id="news">News</h2>
+            <ul class="news">
+                <li><b>Nov 2026:</b> <a href="https://arxiv.org/abs/2606.00990" target="_blank" rel="noopener noreferrer">OSCAR</a> presented as a spotlight at CoRL 2026.</li>
+                <li><b>Sep 2026:</b> <a href="https://arxiv.org/abs/2609.21008" target="_blank" rel="noopener noreferrer">SPARROW</a> and <a href="https://arxiv.org/abs/2609.20983" target="_blank" rel="noopener noreferrer">PIVOT</a> submitted to ICRA 2027.</li>
+                <li><b>Aug 2026:</b> Oral presentation at the U of T Engineering Research Conference.</li>
+                <li><b>Jul 2026:</b> Talk at the Toronto Robotics Conference.</li>
+                <li><b>Apr 2025:</b> Awarded the NSERC CGS-M.</li>
+            </ul>
+        </div>
+
+        <!--Publications-->
+        <div class="panel pubs">
+            <h2 id="publications">Publications</h2>
+            <div class="image_text">
+                <div class="featured_image wide">
+                    <img src="imgs/oscar.png" style="width: 100%;" alt="OSCAR overview figure">
+                </div>
+                <div class="description">
+                    <p style="vertical-align:middle;">
+                        <strong style="color:blue;">OSCAR: Obstacle Survival Curves for Adaptive Robot Navigation</strong><br>
+                        <strong>Hshmat Sahak</strong>, Aoran Jiao, <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/" target="_blank" rel="noopener noreferrer">Nicholas Rhinehart</a>, <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Timothy D. Barfoot</a><br>
+                        <i>Conference on Robot Learning (CoRL), 2026</i> <span>&#183;</span> <b style="color:#c0392b;">Spotlight (top 3.4%)</b><br>
+                        <a href="https://arxiv.org/abs/2606.00990" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a><br><br>
+                        A robot learns how long each class of obstacle (people, carts, chairs) tends to block its route, including from encounters where it
+                        rerouted before the obstacle cleared, and uses these survival curves to decide how long to wait before taking another path.
+                        OSCAR comes within 1% of an oracle in simulation and improves online on a real robot.
+                    </p>
+                </div>
+            </div><br>
+
+            <div class="image_text">
+                <div class="featured_image wide">
+                    <img src="imgs/sparrow.png" style="width: 100%;" alt="SPARROW overview figure">
+                </div>
+                <div class="description">
+                    <p style="vertical-align:middle;">
+                        <strong style="color:blue;">SPARROW: Survival-POMCP for Adaptive Robot Routing, Observation, and Waiting</strong><br>
+                        <strong>Hshmat Sahak</strong>, Aoran Jiao, <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/" target="_blank" rel="noopener noreferrer">Nicholas Rhinehart</a>, <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Timothy D. Barfoot</a><br>
+                        <i>Under review, ICRA 2027</i><br>
+                        <a href="https://arxiv.org/abs/2609.21008" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a><br><br>
+                        A belief-space (POMCP) planner that decides when to wait, observe, or reroute, accounting for blockages along alternate routes
+                        and for when gathering more data is worth the delay. SPARROW reduces mean time-to-goal by 12-26% over OSCAR in simulation and
+                        by 20.5% on a real robot.
+                    </p>
+                </div>
+            </div><br>
+
+            <div class="image_text">
+                <div class="featured_image wide">
+                    <img src="imgs/pivot.png" style="width: 100%;" alt="PIVOT overview figure">
+                </div>
+                <div class="description">
+                    <p style="vertical-align:middle;">
+                        <strong style="color:blue;">PIVOT: Physically Informed Vision-Language Off-Road Traversability for Field Robot Navigation</strong><br>
+                        Aoran Jiao, Wenda Zhao, <strong>Hshmat Sahak</strong>, <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Timothy D. Barfoot</a><br>
+                        <i>Under review, ICRA 2027</i><br>
+                        <a href="https://arxiv.org/abs/2609.20983" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a><br><br>
+                        PIVOT adds vision-language-model (VLM) terrain reasoning to geometric off-road navigation, weighting the VLM's predicted energy
+                        cost, vibration, and wheel slip by how well each matches real measurements. Over 6.4 km of field trials, it raises autonomy from
+                        59.6% to 97.0% compared with geometry-only navigation.
+                    </p>
+                </div>
+            </div><br>
+
+            <div class="image_text">
+                <div class="featured_image">
+                    <img src="imgs/ratatouille.png" style="width: 100%;" alt="Ratatouille overview figure">
+                </div>
+                <div class="description">
+                    <p style="vertical-align:middle;">
+                        <strong style="color:blue;">Ratatouille: Imitation Learning Ingredients for Real-world Social Robot Navigation</strong><br>
+                        <a href="https://www.linkedin.com/in/james-han-9b686a1a8/" target="_blank" rel="noopener noreferrer">James R. Han</a>, Mithun Vanniasinghe, <strong>Hshmat Sahak</strong>, <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/" target="_blank" rel="noopener noreferrer">Nicholas Rhinehart</a>, <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Timothy D. Barfoot</a><br>
+                        <i>arXiv preprint, 2025</i><br>
+                        <a href="https://arxiv.org/abs/2509.17204" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a> / <a href="https://youtu.be/tOdLTXsaYLQ" target="_blank" rel="noopener noreferrer" style="color:purple">Video</a><br><br>
+                        A behavior cloning pipeline for social robot navigation that combines weight perturbations, data augmentation, hybrid action
+                        spaces, action chunking, and other training choices. Without changing the data, it reduces collisions per meter by 6× and
+                        improves success rate by 3× over naïve behavior cloning, in simulation and on a real robot on a dense university campus.
+                    </p>
+                </div>
+            </div><br>
+
+            <div class="image_text">
+                <div class="featured_image">
+                    <img src="imgs/recipevis.png" style="width: 100%;" alt="RecipeVis architecture">
+                </div>
+                <div class="description">
+                    <p style="vertical-align:middle;">
+                        <strong style="color:blue;">Fusing Vision and Language Models to Generate Sequence of Recipe Images from Steps</strong><br>
+                        <strong>Hshmat Sahak</strong><br>
+                        <i>ICLR 2024 Tiny Papers</i><br>
+                        <a href="https://openreview.net/forum?id=McFvoo7s6V" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a><br><br>
+                        RecipeVis generates an image for each step of a recipe by conditioning Stable Diffusion on the previous image and the current
+                        instruction, fusing text and image embeddings with an attention module and a cycle-consistency loss. Conditioning on previous
+                        images outperforms text-to-image baselines.
+                    </p>
+                </div>
+            </div><br>
+
+            <div class="image_text">
+                <div class="featured_image">
+                    <img src="imgs/method.png" style="width: 100%;" alt="Diffusion Inversion method">
+                </div>
+                <div class="description">
+                    <p style="vertical-align:middle;">
+                        <strong style="color:blue;">Training on Thin Air: Improve Image Classification with Generated Data</strong><br>
+                        <a href="https://www.linkedin.com/in/yongchao-zhou-a298a7158/?originalSubdomain=ca" target="_blank" rel="noopener noreferrer">Yongchao Zhou</a>, <strong>Hshmat Sahak</strong>, <a href="https://jimmylba.github.io/" target="_blank" rel="noopener noreferrer">Jimmy Ba</a><br>
+                        <i>ICML 2023 Workshops on Data-centric Machine Learning Research and on Deployable Generative AI</i><br>
+                        <a href="https://sites.google.com/view/diffusion-inversion" target="_blank" rel="noopener noreferrer" style="color:purple">Project Page</a> / <a href="https://arxiv.org/abs/2305.15316" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a> / <a href="https://github.com/yongchaoz/diffusion_inversion" target="_blank" rel="noopener noreferrer" style="color:purple">Code</a><br><br>
+                        Diffusion Inversion generates training data for image classification by inverting real images into Stable Diffusion's latent
+                        space and sampling from noisy versions of these embeddings, so the synthetic data covers the real distribution. It improves
+                        sample efficiency by 2-3x and reduces sampling time by 6.5x.
+                    </p>
+                </div>
+            </div><br>
+
+            <div class="image_text">
+                <div class="featured_image">
+                    <video id="vid" width="100%" autoplay muted loop playsinline aria-label="SR3+ super-resolution animation">
+                        <source src="sr3p.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="description">
+                    <p style="vertical-align:middle;">
+                        <strong style="color:blue;">Denoising Diffusion Probabilistic Models for Robust Image Super-Resolution in the Wild</strong><br>
+                        <strong>Hshmat Sahak</strong>, <a href="https://www.linkedin.com/in/danielwatson6/" target="_blank" rel="noopener noreferrer">Daniel Watson</a>, <a href="https://www.linkedin.com/in/chitwansaharia/?originalSubdomain=ca" target="_blank" rel="noopener noreferrer">Chitwan Saharia</a>, <a href="https://www.cs.toronto.edu/~fleet/" target="_blank" rel="noopener noreferrer">David Fleet</a><br>
+                        <i>arXiv preprint, 2023</i><br>
+                        <a href="https://arxiv.org/abs/2302.07864" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a><br><br>
+                        SR3+ is a diffusion model for blind super-resolution of real-world images, trained with composite, parameterized degradations
+                        and noise-conditioning augmentation at training and test time. It outperforms SR3 and the previous state of the art zero-shot on
+                        real-world benchmarks.
+                    </p>
+                </div>
+            </div><br>
+        </div>
+
+        <!--Gallery-->
+        <div class="panel">
+            <h2 id="gallery">Gallery</h2>
+            <div id="gallery-carousel" class="carousel slide" data-ride="carousel" data-interval="5000">
+                <ol class="carousel-indicators">
+                    <li data-target="#gallery-carousel" data-slide-to="0" class="active"></li>
+                    <li data-target="#gallery-carousel" data-slide-to="1"></li>
+                    <li data-target="#gallery-carousel" data-slide-to="2"></li>
+                    <li data-target="#gallery-carousel" data-slide-to="3"></li>
+                    <li data-target="#gallery-carousel" data-slide-to="4"></li>
+                </ol>
+
+                <div class="carousel-inner" role="listbox">
+                    <div class="item active">
+                        <div class="gallery-frame"><img src="imgs/gallery/corl_talk.jpg" alt="Spotlight talk at CoRL 2026"></div>
+                        <p class="gallery-caption">Spotlight talk on OSCAR at CoRL 2026 in Austin, Texas (Nov 2026).</p>
+                    </div>
+                    <div class="item">
+                        <div class="gallery-frame"><img src="imgs/gallery/corl_poster.jpg" alt="OSCAR poster at CoRL 2026"></div>
+                        <p class="gallery-caption">Presenting the OSCAR poster at CoRL 2026.</p>
+                    </div>
+                    <div class="item">
+                        <div class="gallery-frame"><img src="imgs/gallery/trc_talk.jpg" alt="Talk at the Toronto Robotics Conference"></div>
+                        <p class="gallery-caption">Giving a talk at the Toronto Robotics Conference (Jul 2026).</p>
+                    </div>
+                    <div class="item">
+                        <div class="gallery-frame"><img src="imgs/gallery/quinn_visit_1.jpg" alt="Robot demo with Minister Nolan Quinn"></div>
+                        <p class="gallery-caption">Showing our robot to the Hon. Nolan Quinn, Ontario's Minister of Colleges, Universities, Research Excellence and Security, during his visit to U of T.</p>
+                    </div>
+                    <div class="item">
+                        <div class="gallery-frame"><img class="lowres" src="imgs/gallery/quinn_visit_2.jpg" alt="Explaining the robot to Minister Nolan Quinn"></div>
+                        <p class="gallery-caption">Walking Minister Quinn through our mobile robot platform.</p>
+                    </div>
+                </div>
+
+                <a class="left carousel-control" href="#gallery-carousel" role="button" data-slide="prev">
+                    <span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="right carousel-control" href="#gallery-carousel" role="button" data-slide="next">
+                    <span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                </a>
+            </div>
+            <script>
+                // swipe left/right on touch screens
+                (function () {
+                    var startX = null, el = document.getElementById('gallery-carousel');
+                    el.addEventListener('touchstart', function (e) { startX = e.touches[0].clientX; }, {passive: true});
+                    el.addEventListener('touchend', function (e) {
+                        if (startX === null) return;
+                        var dx = e.changedTouches[0].clientX - startX;
+                        if (Math.abs(dx) > 40) $('#gallery-carousel').carousel(dx < 0 ? 'next' : 'prev');
+                        startX = null;
+                    });
+                })();
+            </script>
         </div>
     </div>
         
@@ -104,14 +303,14 @@
             <h2 id="education">Education</h2><br>
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/uoft_logo.png" style="width: 90%;">
+                    <img src="imgs/uoft_logo.png" style="width: 90%;" alt="University of Toronto logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>University of Toronto</b><br><br>
-                        <b>MASc. in Aerospace Science and Engineering</b> | Sept 2024 - Aug 2026<br>
+                        <b>MASc. in Aerospace Science and Engineering</b> | Sept 2024 - Dec 2026<br>
                         <a href="https://robotics.utoronto.ca/collaborative-specialization-in-robotics/" target="_blank" rel="noopener noreferrer" style="color: green">Collaborative Specialization in Robotics</a><br>
                         <b>Advisors:</b> <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Tim Barfoot</a>, <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/" target="_blank" rel="noopener noreferrer">Nick Rhinehart</a><br>
-                        <b>Thesis:</b> Planning and navigation for indoor mobile robots<br>
+                        <b>Thesis:</b> <a href="masc_thesis.pdf" target="_blank" rel="noopener noreferrer">Learning When to Wait, Observe, and Reroute: Survival-Based Planning for Robot Navigation with Temporary Obstacles</a><br>
                         <b>GPA:</b> 4.00/4.00<br>
                         <b>Relevant Courses:</b> State Estimation for Aerospace Vehicles, Imitation Learning for Robotics, AI Applications in Robotics, Mobile Robotics and Perception
                     </p>
@@ -120,12 +319,13 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/uoft_logo.png" style="width: 90%;">
+                    <img src="imgs/uoft_logo.png" style="width: 90%;" alt="University of Toronto logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>University of Toronto</b><br><br>
                         <a href="https://engsci.utoronto.ca/program/what-is-engsci/" target="_blank" rel="noopener noreferrer" style="color: green">BASc. in Engineering Science</a> | Sept 2019 - Apr 2024<br>
                         <b>Machine Learning Major, Robotics and Mechatronics Minor</b><br>
+                        <b>Thesis:</b> <a href="thesis.pdf" target="_blank" rel="noopener noreferrer">People Detection from LiDAR Point Clouds Collected by Mobile Robots in Cluttered Indoor Environments</a> (advised by <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Tim Barfoot</a>)<br>
                         <b>GPA:</b> 3.99/4.00<br>
                         <b>Relevant Courses:</b> Machine Learning, Robot Modelling and Control, Artificial Intelligence, Control Theory, 
                         Systems Software, Computing, Probabilistic Reasoning, Distributed Systems
@@ -139,12 +339,12 @@
             <h2 id="experience">Work Experience</h2><br>
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/cerebras_logo.png" style="width: 90%;">
+                    <img src="imgs/cerebras_logo.png" style="width: 90%;" alt="Cerebras logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Applied ML Intern</b><br>
                         <a href="https://www.cerebras.net/" target="_blank" rel="noopener noreferrer" style="color: green">Cerebras Systems Inc.</a><br>
-                        <i>May 2024 - Aug 2024 <span>&#183;</span> Toronto, ON, CA</i><br>
+                        <i>May 2024 - Aug 2024 <span>&#183;</span> Toronto, ON, Canada</i><br>
                         Expanded MathVista and MMMU datasets by creating augmented versions with similar samples, improving model performance
                         in multimodal math problem solving and visual reasoning. Compared retrieval methods using CLIP, DINO, and I-JEPA
                         embedding spaces, leading to higher scores across benchmarks including GQA, MathVista, MMMU, and VQA. Developed
@@ -155,10 +355,10 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/tesla_logo.jpeg" style="width: 90%;">
+                    <img src="imgs/tesla_logo.jpeg" style="width: 90%;" alt="Tesla logo">
                 </div>
                 <div class="description">
-                    <p style="vertical-align:middle;"><b>Software Automation Engineer Intern</b><br>
+                    <p style="vertical-align:middle;"><b>Software Engineering Intern</b><br>
                         <a href="https://www.tesla.com/" target="_blank" rel="noopener noreferrer" style="color: green">Tesla</a><br>
                         <i>May 2023 - Aug 2023 <span>&#183;</span> Fremont, CA, USA</i><br>
                         Worked on Root Cause Analysis in the Cell Manufacturing Pipeline, and real-time Monitoring of Systems. Gained
@@ -170,44 +370,45 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/vector_logo.jpeg" style="width: 90%;">
+                    <img src="imgs/vector_logo.jpeg" style="width: 90%;" alt="Vector Institute logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Research Intern</b><br>
                         <a href="https://vectorinstitute.ai/" target="_blank" rel="noopener noreferrer" style="color: green">Vector Institute</a><br>
-                        <i>Jan 2023 - May 2023 <span>&#183;</span> Toronto, ON, CA</i><br>
-                        Worked on using Generative AI, specifically Diffusion Models, to improve performance of discriminative models by training on 
-                        real and synthetic images, instead of just the original dataset. Identified 3 key requirements in order for diffusion-based 
-                        foundation models to outperform original datasets in downstream classification.
+                        <i>Jan 2023 - Apr 2023 <span>&#183;</span> Toronto, ON, Canada</i><br>
+                        Supervised by <a href="https://jimmylba.github.io/" target="_blank" rel="noopener noreferrer">Jimmy Ba</a>. Proposed Diffusion Inversion, which steers Stable Diffusion in latent space to generate synthetic training
+                        data for image classification, improving sample efficiency by 2-3x and reducing sampling time by 6.5x. Identified three key
+                        requirements for diffusion-generated data to outperform the original dataset in downstream classification.
                     </p>
                 </div>
             </div><br>
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/google_logo.jpeg" style="width: 90%;">
+                    <img src="imgs/google_logo.jpeg" style="width: 90%;" alt="Google logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Student Researcher</b><br>
                         <a href="https://research.google/teams/brain/" target="_blank" rel="noopener noreferrer" style="color: green">Google Brain</a><br>
-                        <i>May 2022 - Dec 2022 <span>&#183;</span> Toronto, ON, CA</i><br>
-                        Implemented Denoising Diffusion Probabilistic Models for Robust Super-Resolution (SR) in the wild. My work resulted in a patented
-                        publication. The proposed model, SR3+, is an improvement over SR3 and can be used for photorealistic 4x SR even when
-                        trained on out-of-distribution datasets, and can be cascaded for 16x SR.
+                        <i>May 2022 - Dec 2022 <span>&#183;</span> Toronto, ON, Canada</i><br>
+                        Supervised by <a href="https://www.cs.toronto.edu/~fleet/" target="_blank" rel="noopener noreferrer">David Fleet</a> and Mohammad Norouzi. Built SR3+, a diffusion model for blind super-resolution of real-world
+                        images with noise, blur, and JPEG artifacts, using a parameterized degradation pipeline and noise-conditioning augmentation at
+                        training and test time. SR3+ outperformed the previous state of the art zero-shot on real-world benchmarks, can be cascaded for
+                        16x super-resolution, and led to a patent.
                     </p>
                 </div>
             </div><br>
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/uoft_logo.png" style="width: 90%;">
+                    <img src="imgs/uoft_logo.png" style="width: 90%;" alt="University of Toronto logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Research Intern</b><br>
                         <a href="https://torontoheartcentre.ca/doctors/dr-paul-dorian/" target="_blank" rel="noopener noreferrer" style="color: green">University of Toronto, Division of Cardiology</a><br>
-                        <i>Sep 2021 - Apr 2022 <span>&#183;</span> Toronto, ON, CA <span>&#183;</span> Part-Time</i><br>
-                        I was the Lead Data Scientist in the Toronto Cardiology Team. I worked alongside a team of doctors; we co-authored 2 papers- 
-                        both submitted to The 2022 Canadian Cardiovascular Congress. The project was to determine how patient-reported 
+                        <i>Sep 2021 - Apr 2022 <span>&#183;</span> Toronto, ON, Canada <span>&#183;</span> Part-Time</i><br>
+                        I was the lead data scientist on the Toronto cardiology team, working alongside a team of doctors; we co-authored two papers,
+                        both submitted to the 2022 Canadian Cardiovascular Congress. The project was to determine how patient-reported 
                         breathlessness correlates with several objective measures of respiration.  I analyzed data collected from exercise 
                         stress tests and produced visualizations using Python, MATLAB and Jupyter Notebook.
                     </p>
@@ -216,7 +417,7 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/nvidia_logo.png" style="width: 90%;">
+                    <img src="imgs/nvidia_logo.png" style="width: 90%;" alt="Nvidia logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Deep Learning for Power Architecture Intern</b><br>
@@ -230,136 +431,56 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/uoft_logo.png" style="width: 90%;">
+                    <img src="imgs/uoft_logo.png" style="width: 90%;" alt="University of Toronto logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Research Intern</b><br>
                         <a href="https://d3m.mie.utoronto.ca/" target="_blank" rel="noopener noreferrer" style="color: green">University of Toronto, Data-Driven Decision-Making Lab</a><br>
-                        <i>May 2021 - Aug 2021 <span>&#183;</span> Santa Clara, CA, USA <span>&#183;</span> Part-Time</i><br>
-                        Investigated whether Twitter data was an appropriate indicator of the spread of Covid-19 across Canada and USA. I fine-tuned a 
-                        BERT model (ML model for NLP) using PyTorch to detect mask sentiments, resulting in a 41% improvement in mask attitude classification 
-                        compared to vanilla VADER sentiment analysis, outperforming existing hashtag and regex-based classifiers
+                        <i>May 2021 - Sep 2021 <span>&#183;</span> Toronto, ON, Canada <span>&#183;</span> Part-Time</i><br>
+                        Investigated whether Twitter data was an appropriate indicator of the spread of COVID-19 across Canada and the USA. I fine-tuned a
+                        BERT model using PyTorch to detect mask sentiment, improving mask-attitude classification by 41% over VADER sentiment analysis
+                        and outperforming existing hashtag- and regex-based classifiers.
                     </p>
                 </div>
             </div><br>
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/dsl_logo.png" style="width: 90%;">
+                    <img src="imgs/dsl_logo.png" style="width: 90%;" alt="Dynamic Systems Lab logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Research Intern</b><br>
-                        <a href="https://www.dynsyslab.org/vision-news/" target="_blank" rel="noopener noreferrer" style="color: green">University of Toronto, Dynamic Systems Lab</a><br>
-                        <i>May 2020 - Aug 2020 <span>&#183;</span> Santa Clara, CA, USA <span>&#183;</span> Part-Time</i><br>
-                        Designed and implement a scalable, real time trajectory generation algorithm using MATLAB to synchronize the flight of 50 drones
-                        with live music from a MIDI keyboard. I also surveyed 20+ safe learning research papers and categorized them by key ML concepts
-                        to aid in the creation of a safe learning survey paper.
+                        <a href="https://web.archive.org/web/20200510215904/https://dynsyslab.org/" target="_blank" rel="noopener noreferrer" style="color: green">University of Toronto, Dynamic Systems Lab</a><br>
+                        <i>May 2020 - Aug 2020 <span>&#183;</span> Toronto, ON, Canada <span>&#183;</span> Part-Time</i><br>
+                        Supervised by <a href="https://www.ce.cit.tum.de/lsy/prof-angela-schoellig/" target="_blank" rel="noopener noreferrer">Angela Schoellig</a>. Designed and implemented a scalable, real-time trajectory generation algorithm in MATLAB to synchronize the flight
+                        of 50 drones with live music from a MIDI keyboard. I also surveyed 50+ safe learning papers and organized them by safety definition,
+                        method, and setup to support a survey paper.
                     </p>
                 </div>
             </div><br>
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/sunnybrook_logo.jpeg" style="width: 90%;">
+                    <img src="imgs/sunnybrook_logo.jpeg" style="width: 90%;" alt="Sunnybrook Research Institute logo">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Software Intern</b><br>
                         <a href="https://sunnybrook.ca/research/content/?page=sri-groups-fus" target="_blank" rel="noopener noreferrer" style="color: green">Sunnybrook Research Institute</a><br>
-                        <i>May 2020 - Aug 2020 <span>&#183;</span> Santa Clara, CA, USA <span>&#183;</span> Part-Time</i><br>
-                        Part of the Focused Ultrasound High School Summer Research Program. I implemented an algorithm using Fast
-                        Fourier transform to identify distribution of harmonics present in ultrasound-induced motion signals. I stored
-                        lesion observations in a patient-to-observation database using SQL. I visualized lesion observations as a pseudo-colour, 
-                        allowing for customizing colour pixel and bit representation using MATLAB.
+                        <i>Jul 2019 - Aug 2019 <span>&#183;</span> Toronto, ON, Canada</i><br>
+                        Part of the Focused Ultrasound High School Summer Research Program. I implemented a Fast Fourier Transform-based algorithm
+                        to identify the distribution of harmonics in ultrasound-induced motion signals, stored lesion observations in an SQL database,
+                        and visualized them as pseudo-colour images in MATLAB.
                     </p>
                 </div>
             </div><br>
         </div>        
                 
-        <!--Publications-->
-        <div class="panel">    
-            <h2 id="publications">Publications</h2>
-            <div class="image_text">
-                <div class="featured_image">
-                    <img src="imgs/ratatouille.png" style="width: 100%;">
-                </div>
-                <div class="description">
-                    <p style="vertical-align:middle;">
-                        <strong style="color:blue;">Ratatouille: Imitation Learning Ingredients for Real-world Social Robot Navigation</strong><br>
-                        <a href="https://www.linkedin.com/in/james-han-9b686a1a8/" target="_blank" rel="noopener noreferrer">James R. Han</a>, Mithun Vanniasinghe, <strong>Hshmat Sahak</strong>, <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/" target="_blank" rel="noopener noreferrer">Nicholas Rhinehart</a>, <a href="http://asrl.utias.utoronto.ca/~tdb/" target="_blank" rel="noopener noreferrer">Timothy D. Barfoot</a><br>
-                        <a href="https://arxiv.org/abs/2509.17204" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a> / <a href="https://youtu.be/tOdLTXsaYLQ" target="_blank" rel="noopener noreferrer" style="color:purple">Video</a><br><br>
-                        We present Ratatouille, a behavior cloning pipeline for social robot navigation that integrates weight perturbations, data augmentation,
-                        hybrid action spaces, action chunking, and neural network optimization techniques. Without changing the data, Ratatouille reduces
-                        collisions per meter by 6× and improves success rate by 3× compared to naïve behavior cloning. We validate our approach in both
-                        simulation and the real world, collecting over 11 hours of data on a dense university campus and demonstrating qualitative results
-                        in a public food court.
-                    </p>
-                </div>
-            </div><br>
-
-            <div class="image_text">
-                <div class="featured_image">
-                    <img src="imgs/recipevis.png" style="width: 100%;">
-                </div>
-                <div class="description">
-                    <p style="vertical-align:middle;">
-                        <strong style="color:blue;">RecipeVis: Fusing Vision and Language Models to Generate Sequence of Recipe Images from Steps</strong><br>
-                        <strong>Hshmat Sahak</strong><br>
-                        <a href="https://openreview.net/forum?id=McFvoo7s6V" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a><br><br>
-                        We present RecipeVis, which generates an image for each step in a recipe by conditioning on the previously generated image and current step.
-                        RecipeVis leverages the pretrained text-to-image Stable Diffusion model, as well as text and visual encoders that produce task-agnostic
-                        embeddings. It uses an attention module to fuse text and image embeddings, and adds a cycle consistency loss to the standard diffusion
-                        loss to ensure consistency between output modes. Our empirical study demonstrates that vision-language models incorporating previous
-                        images provide superior results over baseline text-to-image models.
-                    </p>
-                </div>
-            </div><br>
-
-            <div class="image_text">
-                <div class="featured_image">
-                    <img src="imgs/method.png" style="width: 100%;">
-                </div>
-                <div class="description">
-                    <p style="vertical-align:middle;">
-                        <strong style="color:blue;">Training on Thin Air: Improve Image Classification with Generated Data</strong><br>
-                        <a href="https://www.linkedin.com/in/yongchao-zhou-a298a7158/?originalSubdomain=ca" target="_blank" rel="noopener noreferrer">Yongchao Zhou</a>, <strong>Hshmat Sahak</strong>, <a href="https://jimmylba.github.io/" target="_blank" rel="noopener noreferrer">Jimmy Ba</a><br>
-                        <a style="color:purple" target="_blank" rel="noopener noreferrer">Project Page</a> / <a style="color:purple" target="_blank" rel="noopener noreferrer">Paper</a> / <a target="_blank" rel="noopener noreferrer" style="color:purple">Code</a> / <a target="_blank" rel="noopener noreferrer" style="color:purple">Slides</a><br><br>
-                        We present Diffusion Inversion, a simple yet effective method that leverages the pre-trained generative model, Stable Diffusion,
-                        to generate diverse, high-quality training data for image classification. Our approach captures the original data distribution
-                        and ensures data coverage by inverting images to the latent space of Stable Diffusion, and generates diverse novel training images 
-                        by conditioning the generative model on noisy versions of these vectors.
-                    </p>
-                </div>
-            </div><br>
-
-            <div class="image_text">
-                <div class="featured_image">
-                    <!-- <img src="imgs/method.png" style="float: left; margin-right: 15px;" width="175" height="175"> -->
-                    <video id="vid" width="100%" autoplay muted>
-                        <source src="sr3p.mp4" type="video/mp4">
-                    </video>
-                    <script>
-                        document.getElementById('vid').play();
-                    </script>
-                </div>
-                <div class="description">
-                    <p style="vertical-align:middle;">
-                        <strong style="color:blue;">Denoising Diffusion Probabilistic Models for Robust Image Super-Resolution in the Wild</strong><br>
-                        <strong>Hshmat Sahak</strong>, <a href="https://www.linkedin.com/in/danielwatson6/" target="_blank" rel="noopener noreferrer">Daniel Watson</a>, <a href="https://www.linkedin.com/in/chitwansaharia/?originalSubdomain=ca" target="_blank" rel="noopener noreferrer">Chitwan Saharia</a>, <a href="https://www.cs.toronto.edu/~fleet/" target="_blank" rel="noopener noreferrer">David Fleet</a><br>
-                        <a href="https://arxiv.org/abs/2302.07864" target="_blank" rel="noopener noreferrer" style="color:purple">Paper</a><br><br>
-                        This paper introduces SR3+, a diffusion-based model for blind super-resolution, establishing a new state-of-the-art. We advocate 
-                        self-supervised training with a combination of composite, parameterized degradations for self-supervised training, and noise-conditioing 
-                        augmentation during training and testing.
-                    </p>
-                </div>
-            </div><br>
-        </div>
-
         <!--Projects-->
         <div class="panel">
             <h2 id="projects">Projects</h2><br>
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/maze.png" style="width: 100%;">
+                    <img src="imgs/projects/maze.png" style="width: 100%;" alt="Diffusion planner trajectory in a maze">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Enhancing Diffusion Models for Robust and Efficient Robot Motion Planning</b><br>
@@ -375,7 +496,7 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/method.png" style="width: 100%;">
+                    <img src="imgs/projects/method.png" style="width: 100%;" alt="Diffusion Inversion method">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Diffusion Inversion: Steering Pre-Trained Diffusion Models to Improve Image Classification on Rare Datasets</b><br>
@@ -389,28 +510,22 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/blueguardian.jpeg" style="width: 100%;">
+                    <img src="imgs/projects/blueguardian.jpeg" style="width: 100%;" alt="Blue Guardian logo">
                 </div>
                 <div class="description">
-                    <p style="vertical-align:middle;"><b>Blue Guardian: Protect Before they Connect</b><br>
+                    <p style="vertical-align:middle;"><b>Blue Guardian: Protect Before They Connect</b><br>
                         [Research Project] @ Blue Guardian<br><br>
-                        Blue Guardian is a startup that aims to revolutionize Youth Mental Health Detection through Sentiment Analysis of text messages.
+                        Blue Guardian is a startup that aims to improve youth mental health detection through sentiment analysis of text messages.
                         I worked on implementing state-of-the-art NLP methods for emotion detection, including feature extraction and transformer architecture
                         implementation. I also tackled problems of limited and imbalanced datasets resulting from uncommon emotions. Our model has been deployed 
-                        and can be accessed through the app or <a href="#" target="_blank" rel="noopener noreferrer">website</a>.
+                        and can be accessed through the app or website.
                     </p>
                 </div>
             </div><br>
 
             <div class="image_text">
                 <div class="featured_image">
-                    <!-- <img src="imgs/method.png" style="float: left; margin-right: 15px;" width="175" height="175"> -->
-                    <video id="vid" width="100%" autoplay muted>
-                        <source src="sr3p.mp4" type="video/mp4">
-                    </video>
-                    <script>
-                        document.getElementById('vid').play();
-                    </script>
+                    <img src="imgs/projects/sr3p.png" style="width: 100%;" alt="SR3+ super-resolution example">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;">
@@ -426,13 +541,12 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/vghnet.png" style="width: 100%;">
+                    <img src="imgs/projects/vghnet.png" style="width: 100%;" alt="VGH-Net architecture">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>VGH-Net: Predict Restaurant Ratings from Food Images using CNN</b><br>
-                        [Final Project] @ University of Toronto, ECE324: Machine Learning, Software, and Neural Networks<br>
-                        <a href="#" target="_blank" rel="noopener noreferrer">Final Report</a> / <a target="_blank" rel="noopener noreferrer">Code</a><br><br>
-                        We present VGH-Net; a novel architecture for predicting restaurant ratings from a set of food images. VGH-Net training occurs 
+                        [Final Project] @ University of Toronto, ECE324: Machine Learning, Software, and Neural Networks<br><br>
+                        We present VGH-Net, a novel architecture for predicting restaurant ratings from a set of food images. VGH-Net training occurs 
                         in two stages. First, a CNN learns to predict image embeddings matching the output of BERT on a restaurant's text reviews. 
                         Then, it attaches a feed-forward neural network to predict the review-specific restaurant rating from the embedding.
                     </p>
@@ -441,12 +555,11 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/praxis3.png" style="width: 100%;">
+                    <img src="imgs/projects/praxis3.png" style="width: 100%;" alt="Trash n' Track prototype">
                 </div>
                 <div class="description">
-                    <p style="vertical-align:middle;"><b>Trash n' Track : Addressing Waste Management in Ghana</b><br>
-                        [Final Project] @ University of Toronto, ESC204: Praxis III<br>
-                        <a href="#" target="_blank" rel="noopener noreferrer">Final Report</a> / <a href="#" target="_blank" rel="noopener noreferrer">Slides</a><br><br>
+                    <p style="vertical-align:middle;"><b>Trash n' Track: Addressing Waste Management in Ghana</b><br>
+                        [Final Project] @ University of Toronto, ESC204: Praxis III<br><br>
                         Trash n' Track is a modular system that can be attached to existing waste bins to let waste collectors know of the location of full bins. It
                         uses an ultrasonic sensor to determine the available capacity of the waste bin. This information, along with the location of the waste 
                         bin determined from an onboard GPS module, is sent to a server using a LoRa transceiver. We have also created a webapp that connects to 
@@ -457,45 +570,42 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/d3m.png" style="width: 100%;">
+                    <img src="imgs/projects/d3m.png" style="width: 100%;" alt="COVID-19 Twitter analysis dashboard">
                 </div>
                 <div class="description">
-                    <p style="vertical-align:middle;"><b>Using Twitter to detect the Spread of Covid-19</b><br>
-                        [Research Project] @ University of Toronto, Data-Driven Decision-Making Lab<br>
-                        <a href="#" target="_blank" rel="noopener noreferrer">Code</a> / <a href="#" target="_blank" rel="noopener noreferrer">Slides</a><br><br>
-                        Compared COVID statistics in various regions with corresponding COVID-related tweet counts and mask/vaccine hesitancy scores. Used Folium library, 
-                        word clouds and topic modelling to identify spatial & temporal tweet distribution. For more accurate labelling, fine-tuned BERT model using PyTorch 
-                        to detect mask sentiments, improving mask attitude classification by 41% compared to vanilla VADER sentiment analysis and outperforming existing hashtag & regex-based classifiers                  
+                    <p style="vertical-align:middle;"><b>Using Twitter to Detect the Spread of COVID-19</b><br>
+                        [Research Project] @ University of Toronto, Data-Driven Decision-Making Lab<br><br>
+                        Compared COVID statistics in various regions with corresponding COVID-related tweet counts and mask/vaccine hesitancy scores. Used the Folium library, 
+                        word clouds and topic modelling to identify spatial & temporal tweet distribution. For more accurate labelling, fine-tuned a BERT model using PyTorch 
+                        to detect mask sentiments, improving mask attitude classification by 41% compared to vanilla VADER sentiment analysis and outperforming existing hashtag & regex-based classifiers.
                     </p>
                 </div>
             </div><br>
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/chessai.png" style="width: 100%;">
+                    <img src="imgs/projects/chessai.png" style="width: 100%;" alt="Chess board">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Chess AI</b><br>
-                        [Side Project], with Ritvik Singh<br>
-                        <a href="#" target="_blank" rel="noopener noreferrer">Code</a><br><br>
-                        Developed chess engine using Python chess module. Beta release used alpha-beta pruning on a minimax tree. Final version 
-                        uses multiple advanced algorithms, including Killer Move Heuristic, History Heuristic, Principle Variation Search, Transposition Table, 
-                        Zobrist Hashing, Quiescent Search, and Iterative Deepening. The AI is around 1500 ELO as measured by chess.com. 
+                        [Side Project], with Ritvik Singh<br><br>
+                        Developed a chess engine using the Python chess module. Beta release used alpha-beta pruning on a minimax tree. Final version 
+                        uses multiple advanced algorithms, including Killer Move Heuristic, History Heuristic, Principal Variation Search, Transposition Table, 
+                        Zobrist Hashing, Quiescence Search, and Iterative Deepening. The engine plays at around 1500 Elo as measured by chess.com. 
                     </p>
                 </div>
             </div><br>
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/snek.png" style="width: 100%;">
+                    <img src="imgs/projects/snek.png" style="width: 100%;" alt="Snake game">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Snake Game</b><br>
-                        [Final Project] @ University of Toronto, ESC190: Data Structures and Algorithms<br>
-                        <a href="#" target="_blank" rel="noopener noreferrer">Final Report</a> / <a href="#" target="_blank" rel="noopener noreferrer">Code</a><br><br>
+                        [Final Project] @ University of Toronto, ESC190: Data Structures and Algorithms<br><br>
                         Developed an AI agent to play the snake game. The agent starts at the top left and aims to consume all food while avoiding 
-                        hitting the walls and itself as it grows. For small board sizes, used Randomized Path Finding Algorithm. For larger board sizes, 
-                        used DFS on the game state stack to find the target. It is flexible across varying board sizes, while keeping O(n) 
+                        hitting the walls and itself as it grows. For small board sizes, it uses a randomized path-finding algorithm. For larger board sizes, 
+                        it uses DFS on the game-state stack to find the target. It is flexible across varying board sizes, while keeping O(n) 
                         space complexity on an nxn board. 
                     </p>
                 </div>
@@ -503,40 +613,65 @@
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/kohai.png" style="width: 100%;">
+                    <img src="imgs/projects/kohai.png" style="width: 100%;" alt="FRONT can opener attachment">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>FRONT: Improved Can Openers at Kohai Life</b><br>
-                        [Final Project] @ University of Toronto, ESC102: Praxis II, with Mingde Yin, Aoran Jiao, Ryan Ghosh<br>
-                        <a href="#" target="_blank" rel="noopener noreferrer">Report</a> / <a href="#" target="_blank" rel="noopener noreferrer">Demo</a><br><br>
+                        [Final Project] @ University of Toronto, ESC102: Praxis II, with Mingde Yin, Aoran Jiao, Ryan Ghosh<br><br>
                         FRONT: Force Redirection Object Negotiator Tool, a retrofit extension designed to
                         be attached to the actuator bar of the handle of a can opener to allow opening of cans with less directed
                         work and make it easier for people of differing abilities to use in daily life. FRONT is a retrofit module
                         that aims to convert a simpler pulling force in any direction to the traditional rotary force needed to cut a
                         can. The nature of the design is intuitive; to cut the can one simply attaches the module and pulls on a
                         string attached to a rotary guide wheel, guaranteeing that there is some component of force in the
-                        direction of undisturbed motion(useful work)           
+                        direction of undisturbed motion (useful work).
                     </p>
                 </div>
             </div><br>
 
             <div class="image_text">
                 <div class="featured_image">
-                    <img src="imgs/projects/robot.jpeg" style="width: 100%;">
+                    <img src="imgs/projects/robot.jpeg" style="width: 100%;" alt="Robot pet">
                 </div>
                 <div class="description">
                     <p style="vertical-align:middle;"><b>Robot Pet</b><br>
-                        [Side Project], with Gabriel Luo<br>
-                        <a href="#" target="_blank" rel="noopener noreferrer">Code</a> / <a href="#" target="_blank" rel="noopener noreferrer">Demo</a><br><br>
+                        [Side Project], with Gabriel Luo<br><br>
                         Built and programmed a robotic pet that can pick up and sort objects, respond to stimuli, draw, and play the piano.
-                        Worked with Arduino microcontroller; using Bluetooth to control the arm and various sensors for obstacle detection, path planning
+                        Worked with an Arduino microcontroller, using Bluetooth to control the arm and various sensors for obstacle detection, path planning
                         and environmental detection.
                     </p>
                 </div>
             </div><br>
-        </div><br>
+        </div>
+
+        <!--Awards-->
+        <div class="panel">
+            <h2 id="awards">Awards</h2>
+            <ul class="news">
+                <li><b>2025:</b> NSERC Canada Graduate Scholarship &ndash; Master's (CGS-M)</li>
+                <li><b>2024:</b> Vector Scholarship in Artificial Intelligence</li>
+                <li><b>2019&ndash;2023:</b> Rotary Club of Toronto Scholarship (four years)</li>
+                <li><b>2019:</b> C. David Naylor University Scholarship</li>
+                <li><b>2019:</b> Canadian Mathematical Olympiad (invitee)</li>
+            </ul>
+        </div>
+
+        <!--Teaching-->
+        <div class="panel">
+            <h2 id="teaching">Teaching</h2>
+            <p>Teaching Assistant, University of Toronto:</p>
+            <ul class="news">
+                <li>MAT185: Linear Algebra (Fall 2025, Winter 2026)</li>
+                <li>ECE286: Probability and Statistics (Winter 2025, Winter 2026)</li>
+                <li>MIE250: Object-Oriented Programming (Fall 2025)</li>
+                <li>ESC194: Calculus I (Fall 2024, Fall 2025)</li>
+                <li>MIE429: Machine Intelligence Capstone (Fall 2024)</li>
+            </ul>
+        </div>
     </div>
 </div>
+
+<footer class="site-footer">Last updated December 2026</footer>
 
 <!--Interests/Hobbies-->
 <!-- <div style="padding-bottom: 100px;" class="col-md-8 col-md-offset-2">
@@ -562,9 +697,6 @@
     </div>
 </div> -->
 
-
-</div>
-    
 </body>
 
 </html>
